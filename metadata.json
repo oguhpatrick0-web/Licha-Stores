@@ -1,0 +1,6 @@
+{
+  "name": "Licha Stores",
+  "description": "Licha Stores is a premium, modern e-commerce platform featuring high-end footwear, apparel, bags, jewelry, and accessories with pristine cart capabilities and secure admin tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

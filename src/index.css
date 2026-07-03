@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;550;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #1A1A18;
+  --color-navy: #1A1A18;
+  --color-accent: #C9956A;
+  --color-cobalt: #C9956A;
+  --color-neutral-slate: #F7F5F0;
+
+  /* Redefine standard Tailwind slate/gray colors to align with user specifications */
+  --color-slate-50: #F7F5F0;     /* Page background / lightest warm off-white */
+  --color-slate-100: #EAE7E0;    /* Lighter border/divider */
+  --color-slate-200: #E0DDD6;    /* Main border/divider */
+  --color-slate-300: #D5D2CA;    /* Mid border */
+  --color-slate-400: #888580;    /* Muted secondary text */
+  --color-slate-500: #888580;    /* Muted secondary text */
+  --color-slate-600: #6D6A65;    /* Medium dark text */
+  --color-slate-700: #54524F;    /* Dark text */
+  --color-slate-800: #3E3D3A;    /* Very dark gray text/border */
+  --color-slate-900: #1A1A18;    /* Darkest neutral */
+
+  /* Override standard Blue color utilities to map seamlessly to the Warm Accent scale */
+  --color-blue-50: #FAF6F0;      /* Light cream accent tint */
+  --color-blue-100: #F3E6D8;     /* Soft warm cream tint */
+  --color-blue-500: #C9956A;     /* Primary Warm Accent */
+  --color-blue-600: #B88458;     /* Warm Accent hover state */
+  --color-blue-700: #A37044;     /* Warm Accent active state */
+
+  /* Success green for free shipping labels and green badges */
+  --color-green-500: #3A7D44;
+  --color-green-600: #3A7D44;
+  --color-green-700: #2F6637;
+  --color-emerald-500: #3A7D44;
+  --color-emerald-600: #3A7D44;
+}
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideIn {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-in {
+    animation: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+/* Custom styles for high-end scrollbars and details */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom details styling for nice inputs selection range */
+input[type="range"]::-webkit-slider-thumb {
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(10, 25, 47, 0.15);
+}
